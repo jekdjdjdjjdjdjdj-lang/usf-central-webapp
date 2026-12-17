@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الشبكة المركزية لبوتات جامعة صنعاء</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root {
+  --navy: #102A56;
+  --blue: #0756A5;
+  --gold: #D4AF37;
+  --green: #087F70;
+  --light: #EAF1F8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 18px;
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(145deg,#102A56,#0756A5);
+  color: white;
+  min-height: 100vh;
+}
+header {
+  text-align: center;
+  padding: 25px 12px;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  background: #ffffff12;
+  margin-bottom: 22px;
+}
+.logo { font-size: 43px; }
+h1 { font-size: 21px; margin: 10px 0; }
+.subtitle { color: var(--gold); font-size: 13px; }
+.description {
+  color: #e6edf8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 13px;
+}
+.card {
+  min-height: 115px;
+  border: 1px solid #ffffff30;
+  border-radius: 17px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 18px 8px;
+  box-shadow: 0 5px 14px #0003;
+}
+.card span {
+  display: block;
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+.blue { background: #0756A5; }
+.gold { background: #D4AF37; color: #102A56; }
+.green { background: #087F70; }
+.slate { background: #263D60; }
+.section {
+  display: none;
+  margin-top: 20px;
+  padding: 17px;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  border-radius: 17px;
+}
+.section h2 { color: var(--gold); font-size: 19px; }
+.item {
+  display: block;
+  width: 100%;
+  text-align: right;
+  padding: 14px;
+  margin: 9px 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--light);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.back {
+  background: var(--gold);
+  color: var(--navy);
+}
+footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 11px;
+  color: #dce7f5;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🏛️</div>
+  <h1>الشبكة المركزية لبوتات جامعة صنعاء</h1>
+  <div class="subtitle">USF | CENTRAL BOT NETWORK</div>
+  <p class="description">
+    بوابتك الرقمية الموحدة للوصول إلى بوتات الكليات
+    والخدمات والمصادر الأكاديمية.
+  </p>
+</header>
+
+<main id="home" class="grid">
+  <button class="card blue" onclick="showSection('bots')">
+    <span>🤖</span>بوتات الشبكة
+  </button>
+  <button class="card gold" onclick="showSection('colleges')">
+    <span>🎓</span>نبذات الكليات
+  </button>
+  <button class="card green" onclick="showSection('reports')">
+    <span>📤</span>رفع التقارير
+  </button>
+  <button class="card slate" onclick="showSection('contacts')">
+    <span>👥</span>المسؤولون
+  </button>
+  <button class="card blue" onclick="showSection('about')">
+    <span>ℹ️</span>عن الشبكة
+  </button>
+  <button class="card gold" onclick="showSection('support')">
+    <span>📩</span>الدعم الفني
+  </button>
+</main>
+
+<section id="bots" class="section">
+  <h2>🤖 بوتات الشبكة المركزية</h2>
+  <a class="item" href="https://t.me/USFSUFB8_bot">🌾 كلية الزراعة</a>
+  <a class="item" href="https://t.me/USF_CompSci_Bot">💻 كلية الحاسوب</a>
+  <a class="item" href="https://t.me/SHARIAH_LAW_BOT">⚖️ كلية الشريعة والقانون</a>
+  <a class="item" href="https://t.me/Sciences1446_2025_26bot">🔬 كلية العلوم</a>
+  <a class="item" href="https://t.me/USFSUCCE5_bot">📊 كلية التجارة</a>
+  <a class="item" href="https://t.me/USFSUFH_bot">📚 كلية التربية</a>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<section id="colleges" class="section">
+  <h2>🎓 نبذات الكليات</h2>
+  <p>سيتم ربط قائمة الكليات التسع عشرة ومعلوماتها من بيانات البوت في المرحلة التالية.</p>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<section id="reports" class="section">
+  <h2>📤 رفع التقارير</h2>
+  <p>يمكنك إرسال التقارير من خلال بوت الشبكة، وسنربط هذا القسم بنظام التقارير لاحقًا.</p>
+  <button class="item" onclick="openBot()">فتح بوت الشبكة لإرسال تقرير</button>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<section id="contacts" class="section">
+  <h2>👥 المسؤولون</h2>
+  <p>سيتم جلب أسماء المسؤولين من بيانات الشبكة وربطها هنا.</p>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<section id="about" class="section">
+  <h2>🏛️ عن الشبكة</h2>
+  <p>منظومة رقمية موحدة تهدف إلى تسهيل وصول طلاب جامعة صنعاء إلى البوتات والخدمات والمصادر الأكاديمية.</p>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<section id="support" class="section">
+  <h2>📩 الدعم الفني</h2>
+  <a class="item" href="https://t.me/USF_l">التواصل مع الدعم</a>
+  <button class="item back" onclick="goHome()">↩️ الرئيسية</button>
+</section>
+
+<footer>
+  الشبكة المركزية لبوتات جامعة صنعاء<br>
+  USF | CENTRAL BOT NETWORK
+</footer>
+
+<script>
+const tg = window.Telegram?.WebApp;
+if (tg) {
+  tg.ready();
+  tg.expand();
+}
+
+function showSection(id) {
+  document.getElementById("home").style.display = "none";
+  document.querySelectorAll(".section").forEach(s => s.style.display = "none");
+  document.getElementById(id).style.display = "block";
+}
+
+function goHome() {
+  document.querySelectorAll(".section").forEach(s => s.style.display = "none");
+  document.getElementById("home").style.display = "grid";
+}
+
+function openBot() {
+  if (tg) tg.openTelegramLink("https://t.me/");
+  else window.open("https://t.me/", "_blank");
+}
+</script>
+</body>
+</html>
+
